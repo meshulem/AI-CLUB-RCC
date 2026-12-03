@@ -1,0 +1,20 @@
+streamlit>=1.40
+streamlit-webrtc>=0.60
+av
+twilio
+mediapipe==0.10.14
+opencv-python-headless
+numpy<2
+scipy
+pandas
+altair
+joblib
+# Pin this to the exact version you used when you saved the .joblib models
+# (run `pip show scikit-learn` locally), otherwise loading can fail or behave differently:
+scikit-learn
+
+# Only if you set poseModel = 3 (MoveNet) or predictionModel = 4 (Neural Network).
+# These are very heavy for the free cloud tier:
+# tensorflow
+# tensorflow-hub
+# tf-keras
